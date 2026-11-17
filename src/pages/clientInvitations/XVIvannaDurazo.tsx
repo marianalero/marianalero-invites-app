@@ -121,7 +121,7 @@ const calendarButtonProps = {
     },
 };
 const COUNTDOWN_DATE = new Date(2026, 10, 27);
-const RSVP_DATE_LINE = new Date(2026, 10, 15);
+// const RSVP_DATE_LINE = new Date(2026, 10, 15);
 const INVITATION_ID = 46;
 const URL_SONG = `${URL_REPO}canciones/PhotographPiaCover.mp3`;
 const XVIvannaDurazo = () => {
@@ -1790,7 +1790,7 @@ Con mucha alegría, quiero compartir contigo la celebración de mis XV años<br>
             hidePhoneNumberInput={true}
               padding={1}
               guest={guest || undefined}
-              dateLine={RSVP_DATE_LINE}
+              // dateLine={RSVP_DATE_LINE}
               textColor={"white"}
               colorButton={"white"}
               bgColor={PRIMARY}
