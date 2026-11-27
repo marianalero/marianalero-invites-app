@@ -71,7 +71,7 @@ const BODY_TYPO = "montserrat-400";
 const COUNTDOWN_DATE = new Date(2027, 1, 12);
 const RSVP_DATE_LINE = new Date(2027, 0, 12);
 
-const URL_SONG = `${URL_REPO}canciones/LanaDelRey-VideoGames.mp3`;
+const URL_SONG = `${URL_REPO}canciones/un pacto con Dios rabito - cover sax (dhael sax ).mp3`;
 const giftListData: GiftListProps = {
   title: "Lluvia de Sobres",
 
