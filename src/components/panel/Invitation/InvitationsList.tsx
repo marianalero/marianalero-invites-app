@@ -1,6 +1,7 @@
-import { Button, Box, Switch, Typography, Chip, Tooltip } from "@mui/material";
+import { Button, Box, Switch, Typography, Chip, Tooltip, TextField, InputAdornment } from "@mui/material";
 import { Add } from "@mui/icons-material";
-import { useEffect, useState } from "react";
+import SearchRoundedIcon from "@mui/icons-material/SearchRounded";
+import { useEffect, useMemo, useState } from "react";
 import CreateInvitationModal from "./Dialog/CreateInvitationDialog";
 import {
   changeStatus,
@@ -13,9 +14,17 @@ import InvitationActions from "./InvitationActions";
 import { useSnackbar } from "../../../context/snackbarContext";
 import dayjs from "dayjs";
 
+function normalizeSearch(value: string) {
+  return value
+    .normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLowerCase();
+}
+
 export default function InvitationsList() {
   const [invitations, setInvitations] = useState<Invitation[]>([]);
   const [open, setOpen] = useState(false);
+  const [search, setSearch] = useState("");
   const { showSnackbar } = useSnackbar();
 
   const fetchInvitations = async () => {
@@ -41,6 +50,15 @@ export default function InvitationsList() {
       "success"
     );
   };
+
+  const filteredInvitations = useMemo(() => {
+    const value = normalizeSearch(search.trim());
+    if (!value) return invitations;
+
+    return invitations.filter((invitation) =>
+      normalizeSearch(invitation.name ?? "").includes(value)
+    );
+  }, [search, invitations]);
 
   const invitationColumns: GridColDef[] = [
     {
@@ -178,35 +196,69 @@ export default function InvitationsList() {
               fontSize: ".86rem",
             }}
           >
-            {invitations.length} invitaciones registradas
+            {search.trim()
+              ? `${filteredInvitations.length} coincidencias`
+              : `${invitations.length} invitaciones registradas`}
           </Typography>
         </Box>
 
-        <Button
-          variant="contained"
-          startIcon={<Add />}
-          onClick={() => setOpen(true)}
+        <Box
           sx={{
-            borderRadius: "999px",
-            px: 3,
-            bgcolor: "#a41423",
-            color: "#fff",
-            fontFamily: "Montserrat, sans-serif",
-            fontWeight: 600,
-            textTransform: "none",
-            whiteSpace: "nowrap",
-            boxShadow: "0 12px 26px rgba(164,20,35,.18)",
-            "&:hover": {
-              bgcolor: "#7f0f1b",
-              transform: "translateY(-2px)",
-            },
+            display: "flex",
+            gap: 1.5,
+            flexDirection: { xs: "column", sm: "row" },
+            width: { xs: "100%", sm: "auto" },
           }}
         >
-          Nueva invitación
-        </Button>
+          <TextField
+            size="small"
+            variant="outlined"
+            placeholder="Buscar por nombre"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            sx={{
+              width: { xs: "100%", sm: 320 },
+              "& .MuiOutlinedInput-root": {
+                borderRadius: "999px",
+                bgcolor: "#fff",
+                fontFamily: "Montserrat, sans-serif",
+              },
+            }}
+            InputProps={{
+              startAdornment: (
+                <InputAdornment position="start">
+                  <SearchRoundedIcon sx={{ color: "#bdaa8c" }} />
+                </InputAdornment>
+              ),
+            }}
+          />
+
+          <Button
+            variant="contained"
+            startIcon={<Add />}
+            onClick={() => setOpen(true)}
+            sx={{
+              borderRadius: "999px",
+              px: 3,
+              bgcolor: "#a41423",
+              color: "#fff",
+              fontFamily: "Montserrat, sans-serif",
+              fontWeight: 600,
+              textTransform: "none",
+              whiteSpace: "nowrap",
+              boxShadow: "0 12px 26px rgba(164,20,35,.18)",
+              "&:hover": {
+                bgcolor: "#7f0f1b",
+                transform: "translateY(-2px)",
+              },
+            }}
+          >
+            Nueva invitación
+          </Button>
+        </Box>
       </Box>
 
-      <DataGridCustom rows={invitations} columns={invitationColumns} />
+      <DataGridCustom rows={filteredInvitations} columns={invitationColumns} />
 
       {open && (
         <CreateInvitationModal

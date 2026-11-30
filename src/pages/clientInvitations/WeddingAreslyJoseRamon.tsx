@@ -70,8 +70,13 @@ const BODY_TYPO = "montserrat-400";
 
 const COUNTDOWN_DATE = new Date(2027, 1, 12);
 const RSVP_DATE_LINE = new Date(2027, 0, 12);
-
-const URL_SONG = `${URL_REPO}canciones/un pacto con Dios rabito.mp3`;
+const colores = [
+  { nombre: "Blanco", hex: "#FFF" },
+  { nombre: "Rojo", hex: "#950C13" },
+  { nombre: "Beige", hex: "#E2CEB6" },
+  { nombre: "Verde Olivo", hex: TITLE_COLOR },
+];
+const URL_SONG = `${URL_REPO}canciones/Un Pacto Con Dios.mp3`;
 const giftListData: GiftListProps = {
   title: "Lluvia de Sobres",
 
@@ -1411,7 +1416,60 @@ const WeddingAreslyJoseRamon = () => {
                   />
                 </Box>
 
+                <Typography
+                        
+                        className={SECONDARY_TYPO}
                 
+                        sx={{
+                          color:TEXT_PRIMARY,
+                          
+                          fontSize: "1rem",
+                          fontWeight: 400,
+                          lineHeight: 1.3,
+                          mb: { xs: 4, md: 5 },
+                        }}
+                      >
+                        Les agradecemos reservar los siguientes colores para los novios y su cortejo nupcial
+                      </Typography>
+                
+                      <Stack
+                        direction="row"
+                        justifyContent="center"
+                        alignItems="flex-start"
+                        flexWrap="wrap"
+                        gap={{ xs: 2, sm: 3 }}
+                      >
+                        {colores.map((color) => (
+                          <Stack
+                            key={color.hex}
+                            alignItems="center"
+                            spacing={1.5}
+                            
+                          >
+                            <Box
+                              sx={{
+                                width: 50,
+                                height:50,
+                                borderRadius: "50%",
+                                bgcolor: color.hex,
+                                flexShrink: 0,
+                              }}
+                            />
+                
+                            <Typography
+                             className={BODY_TYPO}
+                              sx={{
+                                color: TEXT_PRIMARY,
+                             
+                                fontSize: { xs: 12, sm: 13 },
+                                textAlign: "center",
+                              }}
+                            >
+                              {color.nombre}
+                            </Typography>
+                          </Stack>
+                        ))}
+                      </Stack>
                
               </Box>
             </Grid>
