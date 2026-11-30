@@ -186,10 +186,6 @@ const WeddingAreslyJoseRamon = () => {
     assetUrl("gallery", 1),
   ];
 
-  const miniGallery = [
-    assetUrl("mini-gallery", 0),
-    assetUrl("mini-gallery", 1),
-  ];
 
 //   const albumSection = {
 //   title: "Nuestro álbum",
