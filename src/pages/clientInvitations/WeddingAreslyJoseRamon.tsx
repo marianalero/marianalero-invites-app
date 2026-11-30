@@ -71,7 +71,7 @@ const BODY_TYPO = "montserrat-400";
 const COUNTDOWN_DATE = new Date(2027, 1, 12);
 const RSVP_DATE_LINE = new Date(2027, 0, 12);
 const colores = [
-  { nombre: "Blanco", hex: "#FFF" },
+ 
   { nombre: "Rojo", hex: "#950C13" },
   { nombre: "Beige", hex: "#E2CEB6" },
   { nombre: "Verde Olivo", hex: TITLE_COLOR },
@@ -1439,6 +1439,35 @@ const WeddingAreslyJoseRamon = () => {
                         flexWrap="wrap"
                         gap={{ xs: 2, sm: 3 }}
                       >
+                         <Stack
+                            key={ "#fff"}
+                            alignItems="center"
+                            spacing={1.5}
+                            
+                          >
+                            <Box
+                              sx={{
+                                width: 50,
+                                height:50,
+                                borderRadius: "50%",
+                                bgcolor: "#fff",
+                                flexShrink: 0,
+                                border:"1px solid lightgrey"
+                              }}
+                            />
+                
+                            <Typography
+                             className={BODY_TYPO}
+                              sx={{
+                                color: TEXT_PRIMARY,
+                             
+                                fontSize: { xs: 12, sm: 13 },
+                                textAlign: "center",
+                              }}
+                            >
+                              Blanco
+                            </Typography>
+                          </Stack>
                         {colores.map((color) => (
                           <Stack
                             key={color.hex}
