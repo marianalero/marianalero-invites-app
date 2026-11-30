@@ -71,7 +71,7 @@ const BODY_TYPO = "montserrat-400";
 const COUNTDOWN_DATE = new Date(2027, 1, 12);
 const RSVP_DATE_LINE = new Date(2027, 0, 12);
 
-const URL_SONG = `${URL_REPO}canciones/un pacto con Dios rabito - cover sax (dhael sax ).mp3`;
+const URL_SONG = `${URL_REPO}canciones/un pacto con Dios rabito.mp3`;
 const giftListData: GiftListProps = {
   title: "Lluvia de Sobres",
 
@@ -122,8 +122,8 @@ const calendarButtonProps = {
 const introSealPosition = {
   top: "65%",
   left: "50%",
-  width: "55px",
-  height: "55px",
+  width: "100px",
+  height: "100px",
   transform: "translate(-50%, -50%)",
 };
 
@@ -347,7 +347,7 @@ const WeddingAreslyJoseRamon = () => {
       >
         <Cover
           ourWeddingStart={true}
-          weddingDate="12.FEBRERO.26"
+          weddingDate="12.FEBRERO.27"
           bgImage={assetUrl("cover")}
           brideName="Aresly "
           symbolr={"y"}
@@ -423,49 +423,7 @@ const WeddingAreslyJoseRamon = () => {
     </Typography>
   </Box>
 
-  {/* GALERÍA: insertar aquí el componente existente */}
-  <Box sx={{ width: "100%", mt: 5 }}>
-       <Box sx={{ display: "flex", flexDirection: "column", gap: 2.5, p: 2 }}>
-          {/* FILA 1 */}
-          <Box
-            sx={{
-              display: "grid",
-              gridTemplateColumns: "0.95fr 1.35fr",
-              gap: 1.5,
-              alignItems: "center",
-            }}
-          >
-            <Box
-              component="img"
-              src={miniGallery[1]}
-              sx={{
-                width: "100%",
-                height: "auto",
-                aspectRatio: "auto",
-                objectFit: "contain",
-                display: "block",
-                borderRadius: "22px",
-                boxShadow: "0 10px 28px rgba(0,0,0,.08)",
-              }}
-            />
 
-            <Box
-              component="img"
-              src={miniGallery[0]}
-              sx={{
-                width: "100%",
-                aspectRatio: "4 / 3",
-                objectFit: "cover",
-                borderRadius: "22px",
-                boxShadow: "0 10px 28px rgba(0,0,0,.08)",
-              }}
-            />
-          </Box>
-
-  
-         
-        </Box>
-  </Box>
 </Box>
 
         
@@ -852,7 +810,7 @@ const WeddingAreslyJoseRamon = () => {
                   className={SECONDARY_TYPO}
                   sx={{
                     // fontWeight: 700,
-                    color: DECORATION,
+                     color: TEXT_PRIMARY,
                     fontSize: "1.4rem",
                     mb: 1,
                   }}
@@ -897,7 +855,7 @@ const WeddingAreslyJoseRamon = () => {
                     letterSpacing: ".05em",
                   }}
                 >
-                  05:00 PM
+                  05:30 PM
                 </Typography>
               </Box>
 
@@ -922,7 +880,7 @@ const WeddingAreslyJoseRamon = () => {
                       borderRadius: "999px",
 
                       background:
-                       BUTTON_PRIMARY,
+                       BG_SECTION,
 
                       color: "#FAF6F0",
 
@@ -1013,7 +971,7 @@ const WeddingAreslyJoseRamon = () => {
                   className={SECONDARY_TYPO}
                   sx={{
                     // fontWeight: 700,
-                    color: DECORATION,
+                    color: TEXT_PRIMARY,
                     fontSize: "1.4rem",
                     mb: 1,
                   }}
@@ -1082,7 +1040,7 @@ const WeddingAreslyJoseRamon = () => {
                       borderRadius: "999px",
 
                       background:
-                       BUTTON_PRIMARY,
+                       BG_SECTION,
 
                       color: "#FAF6F0",
 
@@ -1165,7 +1123,12 @@ const WeddingAreslyJoseRamon = () => {
             </Box>
           </Fade>
         </div>
-      
+        <ImageMiddle
+          bgPosition="30%"
+          height="40vh"
+          bgImage={assetUrl("mini-gallery", 0)}
+          bgPositionY="20%"
+        ></ImageMiddle>
           <Box
               component="section"
               sx={{
@@ -1460,7 +1423,12 @@ const WeddingAreslyJoseRamon = () => {
             <Grid size={{ xs: 12, md: 12 }}></Grid>
           </Grid>
         </Box>
-   
+    <ImageMiddle
+          bgPosition="30%"
+          height="40vh"
+          bgImage={assetUrl("mini-gallery", 1)}
+          bgPositionY="20%"
+        ></ImageMiddle>
         <Box bgcolor={BG_SECTION} px={3} py={2} position={"relative"}>
             <Box
               component="img"
@@ -1483,8 +1451,10 @@ const WeddingAreslyJoseRamon = () => {
                     width: "100%",
                     maxWidth: 470,
                     bgcolor: "white",
-                    p: { xs: 2.5, sm: 4, md: 5 },
-                    paddingTop:3,
+                    // p: { xs: 2.5, sm: 4, md: 5 },
+                    px:2.5,
+                    paddingTop:6,
+                    paddingBottom:5,
                     borderRadius: 0,
                     boxShadow: "0 18px 45px rgba(0,0,0,.08)",
                     position: "relative",
@@ -1499,8 +1469,8 @@ const WeddingAreslyJoseRamon = () => {
                       sx={{
                         color: giftListData.textColor,
                         textAlign: "center",
-
-                        lineHeight: 1.9,
+                        mt:3,
+                        
                         mb: 2,
 
                         fontSize: "2.5rem",
@@ -1675,7 +1645,7 @@ const WeddingAreslyJoseRamon = () => {
                 md: "400px",
                 l: "400px",
               },
-              background: BUTTON_PRIMARY,
+              background: BG_ACCENT,
               borderRadius: "180px 180px 0 0",
               px: 4,
               py: 6,

@@ -237,7 +237,7 @@ const routes: RouteConfig[] = [
 
 
 
-  {path:'/prev-ajr', element:<WeddingAreslyJoseRamon></WeddingAreslyJoseRamon>},
+  {path:'/prev-ajr-2', element:<WeddingAreslyJoseRamon></WeddingAreslyJoseRamon>},
 
 
 ];
