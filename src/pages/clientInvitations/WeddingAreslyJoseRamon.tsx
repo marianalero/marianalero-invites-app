@@ -1715,7 +1715,7 @@ const WeddingAreslyJoseRamon = () => {
               dateLine={RSVP_DATE_LINE}
               textColor={"white"}
               colorButton={"white"}
-              bgColor={BUTTON_PRIMARY}
+              bgColor={BG_ACCENT}
               mainTypo={SECONDARY_TYPO}
               bodyTypo={BODY_TYPO}
               count={invitedGuests}
