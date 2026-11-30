@@ -56,7 +56,7 @@ const BG_ACCENT = "#D8C3A5";     // Beige
 const TITLE_COLOR = "#6B7443";   // Verde olivo
 const TEXT_PRIMARY = "#6B7443"; // Verde olivo
 
-const BUTTON_PRIMARY = "#D81B78"; // Rosa fucsia
+
 
 const BORDER_COLOR = "#D8C3A5"; // Beige
 
