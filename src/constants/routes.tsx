@@ -186,7 +186,7 @@ const routes: RouteConfig[] = [
 {path:'/boda-vianney-alberto', element:<WeddingVianneyAlberto></WeddingVianneyAlberto>},
 
   {path:'/boda-soledad-hector', element:<WeddingSolHector></WeddingSolHector>},
-
+ {path:'/boda-aresly-jose-ramon', element:<WeddingAreslyJoseRamon></WeddingAreslyJoseRamon>},
   //Bautizo
   //XV
   {path:'/xv-valentina', element: <XVValeria></XVValeria>},
