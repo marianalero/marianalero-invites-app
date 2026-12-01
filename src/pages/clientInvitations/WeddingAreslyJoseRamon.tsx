@@ -291,7 +291,7 @@ const WeddingAreslyJoseRamon = () => {
   }, [guestId]);
 
   useEffect(() => {
-    document.title = "Boda aresly-jose-ramon & José Ramón";
+    document.title = "Boda Aresly & José Ramón";
   }, []);
 
   return (
@@ -314,7 +314,7 @@ const WeddingAreslyJoseRamon = () => {
         onEnter={handleEnter}
         musicRef={musicRef}
         title="Una celebración está por comenzar"
-        brideName="aresly-jose-ramon"
+        brideName="Aresly"
         groomName="José Ramón"
         ampersonSymbol="&"
         namesTypo={MAIN_TYPO}
@@ -350,7 +350,7 @@ const WeddingAreslyJoseRamon = () => {
           ourWeddingStart={true}
           weddingDate="12.FEBRERO.27"
           bgImage={assetUrl("cover")}
-          brideName="aresly-jose-ramon "
+          brideName="Aresly"
           symbolr={"y"}
           groomName={"José Ramón"}
           className={MAIN_TYPO}
@@ -1113,7 +1113,7 @@ const WeddingAreslyJoseRamon = () => {
               </Typography>
               <Box display={"flex"} justifyContent={"center"} mt={2}>
                 <CalendarButton
-                  title="Boda de aresly-jose-ramon & José Ramón"
+                  title="Boda de Aresly & José Ramón"
                   startDate="20270212T170000"
                   endDate="20270213T020000"
                   location="Santa Elena/Villa Italia"
