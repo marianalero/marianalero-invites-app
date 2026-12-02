@@ -646,6 +646,19 @@ const WeddingAreslyJoseRamon = () => {
                             >
                             Elizabeth Alejandra Esquer Durán
                             </Typography>
+                             <Typography
+                             className={`${SECONDARY_TYPO} italic`}
+                              sx={{
+                              
+                                fontSize: "1.5rem",
+          
+                                lineHeight: 1.25,
+                                color: TEXT_PRIMARY,
+                                // whiteSpace:"nowrap"
+                              }}
+                            >
+                             Enrique Esquer Cardenas
+                            </Typography>
                           </Stack>
                         </Box>
           
