@@ -111,6 +111,7 @@ import XVIker from "../pages/clientInvitations/XVIKER";
 import XVDanielaNatalhi from "../pages/clientInvitations/XVDanielaNatalhi";
 import BabyShowerAmelia from "../pages/clientInvitations/BabyShowerAmelia2";
 import WeddingAreslyJoseRamon from "../pages/clientInvitations/WeddingAreslyJoseRamon";
+import XVValeriaSerrato from "../pages/clientInvitations/XVValeriaSerrato";
 
 interface RouteConfig {
   path: string;
@@ -237,7 +238,8 @@ const routes: RouteConfig[] = [
 
 
 
-  {path:'/prev-ajr-2', element:<WeddingAreslyJoseRamon></WeddingAreslyJoseRamon>},
+  {path:'/prev-vs', element:<XVValeriaSerrato></XVValeriaSerrato>},
+
 
 
 ];
