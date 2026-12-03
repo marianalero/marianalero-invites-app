@@ -390,7 +390,7 @@ const XVValeriaSerrato = () => {
         color: "#F7F2F8",
       }}
     >
-      Valeria Serrato
+      Valentina Serrato
     </Typography>
   <Box
       sx={{

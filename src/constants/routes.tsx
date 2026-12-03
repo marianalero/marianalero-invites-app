@@ -217,6 +217,7 @@ const routes: RouteConfig[] = [
 {path:'/xv-melissa', element:<XVMelissa></XVMelissa>},
     {path:'/xv-iker-omar', element:<XVIker></XVIker>},
   {path:'/xv-daniela-natalhi', element: <XVDanielaNatalhi></XVDanielaNatalhi>},
+  {path:'xv-valentina-serrato', element:<XVValeriaSerrato></XVValeriaSerrato>},
 
   {path:'/bau-alondra', element: <BauAlondra></BauAlondra>},
   {path:'/bau-matias', element: <BauMatias></BauMatias>},
