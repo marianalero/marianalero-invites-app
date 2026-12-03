@@ -378,6 +378,7 @@ const XVValeriaSerrato = () => {
 
     <Typography
       className={MAIN_TYPO}
+      translate="no"
       sx={{
        
         fontSize: {
@@ -469,7 +470,7 @@ const XVValeriaSerrato = () => {
           <Box
             component="img"
             src={assetUrl("middle-image",2)}
-            alt="Valentina"
+            alt="Valeria"
             sx={{
               display: "block",
               width: "100%",
