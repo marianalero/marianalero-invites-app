@@ -1356,7 +1356,7 @@ const XVValeriaSerrato = () => {
                 lineHeight: 1.8,
               }}
             >
-              Hemos reservado para tu familia
+              Hemos reservado<br></br> para tu familia
             </Typography>
 
             {/* <Typography
