@@ -1356,12 +1356,10 @@ const XVValeriaSerrato = () => {
                 lineHeight: 1.8,
               }}
             >
-              Hemos
-              <br />
-              Reservado
+              Hemos reservado para tu familia
             </Typography>
 
-            <Typography
+            {/* <Typography
             className={MAIN_TYPO}
               sx={{
                 mr:3,
@@ -1375,7 +1373,7 @@ const XVValeriaSerrato = () => {
               }}
             >
               {guest ? guest.totalAssigned : invitedGuests}
-            </Typography>
+            </Typography> */}
 
             <Typography
             className={BODY_TYPO}
@@ -1388,7 +1386,7 @@ const XVValeriaSerrato = () => {
                 lineHeight: 1.8,
               }}
             >
-              Lugares para
+              lugares para
               <br />
               celebrar juntos
             </Typography>
